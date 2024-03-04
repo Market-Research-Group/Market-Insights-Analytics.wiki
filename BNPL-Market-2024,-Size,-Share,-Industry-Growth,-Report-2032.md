@@ -1,4 +1,7 @@
 <p>According to the latest report by IMARC Group, titled “<strong>Buy Now Pay Later Market: Global Industry Trends, Share, Size, Growth, Opportunity and Forecast 2024-2032</strong>”, offers a comprehensive analysis of the industry, which comprises insights on the global Buy Now Pay Later market. The report also includes competitor and regional analysis, and contemporary advancements in the market.</p>
+
+![BNPL Market](https://cdn.open-pr.com/L/1/L111978665_g.jpg)
+
 <p>The global <span style="color: #0000ff;"><a style="color: #0000ff;" href="https://www.imarcgroup.com/buy-now-pay-later-market"><strong>BNPL market size</strong></a></span> reached <strong>US$ 7,755.2 Million</strong> in 2023. Looking forward, IMARC Group expects the market to reach <strong>US$ 51,793.6 Million</strong> by 2032, exhibiting a <strong>growth rate (CAGR) of 23.49%</strong> during 2024-2032.</p>
 <p><strong>Factors Affecting the Growth of the Buy Now Pay Later Industry:</strong></p>
 <ul>
